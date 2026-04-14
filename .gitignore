@@ -1,0 +1,41 @@
+# Zephyr / west build outputs
+build/
+
+# CMake artifacts (if generated in source tree)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Toolchain and binary outputs
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.elf
+*.bin
+*.hex
+*.map
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Python virtual environments
+.venv/
+venv/
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
